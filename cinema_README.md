@@ -1,6 +1,25 @@
 # Bilibili 影视 顶部海报
 
 ---
+## 北欧式父女困局， 拥抱创伤也拥抱爱
+![北欧式父女困局， 拥抱创伤也拥抱爱](https://i0.hdslb.com/bfs/bangumi/image/924dd7372836fea4f14e023c37275ae2b042a186.png)
+
+## 晋级新生名单出炉！叶童于洋笑到飙泪
+![晋级新生名单出炉！叶童于洋笑到飙泪](https://i0.hdslb.com/bfs/bangumi/image/a9969be945f89b5c63866135e721e83b0395b12e.png)
+
+## 戏宇宙丨让传统中国戏曲闪耀丹绒亚路！
+![戏宇宙丨让传统中国戏曲闪耀丹绒亚路！](https://i0.hdslb.com/bfs/bangumi/image/81fd03e70439cf81aa425a6c647d511da658aa06.png)
+
+## 蒋奇明，还有什么语言是你不会的？
+![蒋奇明，还有什么语言是你不会的？](https://i0.hdslb.com/bfs/bangumi/image/8d38a8657f346ce918aaf793c203437020e012e1.png)
+
+## 来灵笼盛典见证马克冉冰婚礼！
+![来灵笼盛典见证马克冉冰婚礼！](https://i0.hdslb.com/bfs/bangumi/image/55d5c63827ef21d98efcfee2ea2142353b8e7418.png)
+
+## 光怪陆离的魏玛共和国浮世绘！
+![光怪陆离的魏玛共和国浮世绘！](https://i0.hdslb.com/bfs/bangumi/image/d914339e5840cad4e7071f471422641759228890.png)
+
+
 ## 老友返场！黄誉博喻言回归打歌歌友会！
 ![老友返场！黄誉博喻言回归打歌歌友会！](https://i0.hdslb.com/bfs/bangumi/image/7c6ea34812e53b1b4a9a75c4837eb11549b10197.png)
 
