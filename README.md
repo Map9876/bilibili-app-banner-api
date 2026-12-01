@@ -355,6 +355,13 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## 美妙射击部
+![美妙射击部](https://i0.hdslb.com/bfs/bangumi/image/a5ffbf9ce455ad7009d080152da04267f05672ff.png)
+
+## 十二月动画种草激励计划
+![十二月动画种草激励计划](https://i0.hdslb.com/bfs/bangumi/image/923ec635ebba635122abdb9a4dd82d37ce191bc0.png)
+
+
 
 ## 烧窑的话也要马克杯 第二季
 ![烧窑的话也要马克杯 第二季](https://i0.hdslb.com/bfs/bangumi/image/6acb6bf73e3b4a8379deefeba606f1c8d933e568.png)
