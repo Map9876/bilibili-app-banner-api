@@ -355,6 +355,13 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## 盾之勇者成名录 第三季
+![盾之勇者成名录 第三季](https://i0.hdslb.com/bfs/bangumi/image/c922c281fcdd585902947a2e5cda7df3d9480c25.png)
+
+## 圣女魔力无所不能 第二季
+![圣女魔力无所不能 第二季](https://i0.hdslb.com/bfs/bangumi/image/1d998d4a2f32e7853cb28f93e5f4206435e26d51.png)
+
+
 ## 美妙射击部
 ![美妙射击部](https://i0.hdslb.com/bfs/bangumi/image/a5ffbf9ce455ad7009d080152da04267f05672ff.png)
 
