@@ -1,6 +1,28 @@
 # Bilibili 影视 顶部海报
 
 ---
+## 天下霸唱IP续作，中式惊悚感拉满
+![天下霸唱IP续作，中式惊悚感拉满](https://i0.hdslb.com/bfs/bangumi/image/8a4032c4a6a37bf76f52c43d256b47cfe576ec53.png)
+
+## 拉斯维加斯舞女的最后一舞
+![拉斯维加斯舞女的最后一舞](https://i0.hdslb.com/bfs/bangumi/image/2e0ff2953c64cecd4c344fc5ac34823ae52b776c.png)
+
+## 这钟楼是不是显得我屁股太大了？
+![这钟楼是不是显得我屁股太大了？](https://i0.hdslb.com/bfs/bangumi/image/2c7dea02c74f5345d9bac7a4f4487a3c649b4a57.png)
+
+## 猫狗CP启蒙作
+![猫狗CP启蒙作](https://i0.hdslb.com/bfs/bangumi/image/ae31a3f17e8954419baa39325d455d51acbbf8b7.png)
+
+## 吴克群谢兴阳见证一场特别的婚礼
+![吴克群谢兴阳见证一场特别的婚礼](https://i0.hdslb.com/bfs/bangumi/image/8ce6fbebe294f16ad817c94e0f0d22d1028686b1.png)
+
+## 李晟惊喜入席，一同寻味绍兴
+![李晟惊喜入席，一同寻味绍兴](https://i0.hdslb.com/bfs/bangumi/image/199c4d8b7fa6f8830a352b98657a5422a77c8d94.png)
+
+## 挑战38天“不打烊”改造公益小店
+![挑战38天“不打烊”改造公益小店](https://i0.hdslb.com/bfs/bangumi/image/f147c98cf9bbff752712397427979b75464a4483.png)
+
+
 ## 灵笼盛典顶级视效就位邀你赴约！
 ![灵笼盛典顶级视效就位邀你赴约！](https://i0.hdslb.com/bfs/bangumi/image/55d5c63827ef21d98efcfee2ea2142353b8e7418.png)
 
