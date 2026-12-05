@@ -355,6 +355,10 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## 我立于百万生命之上
+![我立于百万生命之上](https://i0.hdslb.com/bfs/bangumi/image/4eef1ac295e840bcdbd79a3dc6e0db9de9ab602f.png)
+
+
 ## 我，不是说了能力要平均值么！
 ![我，不是说了能力要平均值么！](https://i0.hdslb.com/bfs/bangumi/image/09e5a13c2aa577b42ee2f14ef9eea625a5bf0ddc.png)
 
