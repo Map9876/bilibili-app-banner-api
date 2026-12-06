@@ -355,6 +355,13 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## 熊熊勇闯异世界
+![熊熊勇闯异世界](https://i0.hdslb.com/bfs/bangumi/image/19286c4cdbc331ebea1d2f1f734f8a27f60ab067.png)
+
+## 灵笼:落子无悔
+![灵笼:落子无悔](https://i0.hdslb.com/bfs/bangumi/image/8a0da40ae4533be8ac7b4288df14015aff605dba.png)
+
+
 ## 我立于百万生命之上
 ![我立于百万生命之上](https://i0.hdslb.com/bfs/bangumi/image/4eef1ac295e840bcdbd79a3dc6e0db9de9ab602f.png)
 

@@ -1,6 +1,19 @@
 # Bilibili 影视 顶部海报
 
 ---
+## 公主界的扛把子
+![公主界的扛把子](https://i0.hdslb.com/bfs/bangumi/image/58fefe246202c579738c66bbd6f080c9fc14be50.png)
+
+## 戏宇宙丨读懂南洋华人的乡愁
+![戏宇宙丨读懂南洋华人的乡愁](https://i0.hdslb.com/bfs/bangumi/image/81fd03e70439cf81aa425a6c647d511da658aa06.png)
+
+## 张馨予贾冰看哭！谁家喜剧这么催泪啊
+![张馨予贾冰看哭！谁家喜剧这么催泪啊](https://i0.hdslb.com/bfs/bangumi/image/0343fd9083844a8ba73eaec245eedd2de77b44f2.png)
+
+## 漫威神作！洛基的成神之路
+![漫威神作！洛基的成神之路](https://i0.hdslb.com/bfs/bangumi/image/d17030cc90b208de71e101291a2b600710997aec.png)
+
+
 ## 南宋风云人物
 ![南宋风云人物](https://i0.hdslb.com/bfs/bangumi/image/adbef0434dfe05c0fa0cccd8e05a6bc7a00efbe2.png)
 
