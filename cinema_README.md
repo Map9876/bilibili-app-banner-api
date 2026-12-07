@@ -1,6 +1,16 @@
 # Bilibili 影视 顶部海报
 
 ---
+## 添麻烦了，哥。
+![添麻烦了，哥。](https://i0.hdslb.com/bfs/bangumi/image/e90fbe5059e53336d0e8aa1ed6e0a4b12883acfa.png)
+
+## 深入原始森林，感受神奇大自然！
+![深入原始森林，感受神奇大自然！](https://i0.hdslb.com/bfs/bangumi/image/68b32553387d28e7dea77654fe879cfb46e04d9a.png)
+
+## 德爷回归！官宣定档
+![德爷回归！官宣定档](https://i0.hdslb.com/bfs/bangumi/image/642508beaf69b04145416a4e9d1f2c6e0525313c.png)
+
+
 ## 公主界的扛把子
 ![公主界的扛把子](https://i0.hdslb.com/bfs/bangumi/image/58fefe246202c579738c66bbd6f080c9fc14be50.png)
 
