@@ -1,6 +1,16 @@
 # Bilibili 影视 顶部海报
 
 ---
+## 银河快递、房东的猫温柔开唱
+![银河快递、房东的猫温柔开唱](https://i0.hdslb.com/bfs/bangumi/image/9f23b638d0fe83e9fb1dffaa8c7014f36816e258.png)
+
+## 荒野独居第一季 
+![荒野独居第一季 ](https://i0.hdslb.com/bfs/bangumi/image/d6a30175c2334472507880abb5918393d187a636.png)
+
+## 文物里的青海
+![文物里的青海](https://i0.hdslb.com/bfs/bangumi/image/6973189fa0769c0ae904d4ebeb3aef0320076716.png)
+
+
 ## 添麻烦了，哥。
 ![添麻烦了，哥。](https://i0.hdslb.com/bfs/bangumi/image/e90fbe5059e53336d0e8aa1ed6e0a4b12883acfa.png)
 

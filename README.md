@@ -355,6 +355,10 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## 香格里拉边境
+![香格里拉边境](https://i0.hdslb.com/bfs/bangumi/image/1a2e6645dcc6113a78f4db5efb479ada0860bd97.png)
+
+
 ## 暗杀者面板数值比勇者还要强
 ![暗杀者面板数值比勇者还要强](https://i0.hdslb.com/bfs/bangumi/image/5e7304058f9552efed11d012b22fffb9e63c37be.png)
 
