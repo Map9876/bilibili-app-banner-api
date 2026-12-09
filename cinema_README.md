@@ -1,6 +1,13 @@
 # Bilibili 影视 顶部海报
 
 ---
+## 古墓派互动季：地下惊情
+![古墓派互动季：地下惊情](https://i0.hdslb.com/bfs/bangumi/image/43098bd2f7f76d775cbffb17d0aaadfdb80edc73.png)
+
+## 章若楠X金靖，我们天下第一好！
+![章若楠X金靖，我们天下第一好！](https://i0.hdslb.com/bfs/bangumi/image/8cded052cf35b9b61495b599fd829902ec1ed81f.png)
+
+
 ## 银河快递、房东的猫温柔开唱
 ![银河快递、房东的猫温柔开唱](https://i0.hdslb.com/bfs/bangumi/image/9f23b638d0fe83e9fb1dffaa8c7014f36816e258.png)
 

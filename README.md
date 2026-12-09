@@ -355,6 +355,10 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## 世界顶尖的暗杀者,转生为异世界贵族
+![世界顶尖的暗杀者,转生为异世界贵族](https://i0.hdslb.com/bfs/bangumi/image/5d86b27f54229f32f16b75750326d52e4826145f.png)
+
+
 ## 香格里拉边境
 ![香格里拉边境](https://i0.hdslb.com/bfs/bangumi/image/1a2e6645dcc6113a78f4db5efb479ada0860bd97.png)
 
