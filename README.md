@@ -355,6 +355,13 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## 新米奇妙妙屋 第一季
+![新米奇妙妙屋 第一季](https://i0.hdslb.com/bfs/bangumi/image/4a0332568217245e5994ea6afd16d9bbbce2871f.png)
+
+## 常见副作用
+![常见副作用](https://i0.hdslb.com/bfs/bangumi/image/73d15e65ca7351a88443c0e02c76a402d8b7cd11.png)
+
+
 ## 世界顶尖的暗杀者,转生为异世界贵族
 ![世界顶尖的暗杀者,转生为异世界贵族](https://i0.hdslb.com/bfs/bangumi/image/5d86b27f54229f32f16b75750326d52e4826145f.png)
 
