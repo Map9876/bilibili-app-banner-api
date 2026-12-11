@@ -355,6 +355,13 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## 爱书的下克上
+![爱书的下克上](https://i0.hdslb.com/bfs/bangumi/image/140e49ed0e17e6c90b0b3089740557c722e984d5.png)
+
+## 镇魂街 第五季
+![镇魂街 第五季](https://i0.hdslb.com/bfs/bangumi/image/e02958575e080b125c422f45f39c8f7b6c95acb2.png)
+
+
 ## 新米奇妙妙屋 第一季
 ![新米奇妙妙屋 第一季](https://i0.hdslb.com/bfs/bangumi/image/4a0332568217245e5994ea6afd16d9bbbce2871f.png)
 

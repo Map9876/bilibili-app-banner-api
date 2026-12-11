@@ -1,6 +1,28 @@
 # Bilibili 影视 顶部海报
 
 ---
+## 【单挑荒野：火之章】
+![【单挑荒野：火之章】](https://i0.hdslb.com/bfs/bangumi/image/ada2a8938129076f890ee4c22fabb26a378b5d64.png)
+
+## 地狱厨房 第24季
+![地狱厨房 第24季](https://i0.hdslb.com/bfs/bangumi/image/4e5817bc0a2f9df923ffd194c8569d9b506efd32.png)
+
+## 翟潇闻陈婧霏解锁打歌舞台新魅力
+![翟潇闻陈婧霏解锁打歌舞台新魅力](https://i0.hdslb.com/bfs/bangumi/image/3d5e4e5ef600b617e7e57f6810ad21e352f0acb2.png)
+
+## 这个地方我爬过的
+![这个地方我爬过的](https://i0.hdslb.com/bfs/bangumi/image/2b7128dd095d626eb9b61460a4c532b817af1bcb.png)
+
+## 唱将大师课开讲！速围观周深陈楚生授课
+![唱将大师课开讲！速围观周深陈楚生授课](https://i0.hdslb.com/bfs/bangumi/image/16f9d46808add751c0ad538407dd34c95fea624b.png)
+
+## 对抗路夫妇灵魂互换了是何意味
+![对抗路夫妇灵魂互换了是何意味](https://i0.hdslb.com/bfs/bangumi/image/ff1f2c9b13afbde4db8af13d084c9082cab2a14d.png)
+
+## 他的字典里没有不可能！
+![他的字典里没有不可能！](https://i0.hdslb.com/bfs/bangumi/image/ca3a2ef681fc6914fca36a41e31f9fcf2f7f63eb.png)
+
+
 ## 文脉春秋・十大千年古城
 ![文脉春秋・十大千年古城](https://i0.hdslb.com/bfs/bangumi/image/419ef06441716b5a7d3eae6e9ab34876849dd591.png)
 
