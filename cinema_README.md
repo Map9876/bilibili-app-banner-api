@@ -1,6 +1,13 @@
 # Bilibili 影视 顶部海报
 
 ---
+## 笑有新生：致敬春晚经典爆梗贾冰笑翻！
+![笑有新生：致敬春晚经典爆梗贾冰笑翻！](https://i0.hdslb.com/bfs/bangumi/image/21f158b421b9469e285d7ed1449b152ebf76d0de.png)
+
+## 《德爷的野人生存指南》⬆
+![《德爷的野人生存指南》⬆](https://i0.hdslb.com/bfs/bangumi/image/9d4a0031bac8b7f6549c21db2b3b81ee89319749.png)
+
+
 ## 【单挑荒野：火之章】
 ![【单挑荒野：火之章】](https://i0.hdslb.com/bfs/bangumi/image/ada2a8938129076f890ee4c22fabb26a378b5d64.png)
 
