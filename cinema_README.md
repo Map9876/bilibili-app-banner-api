@@ -1,6 +1,13 @@
 # Bilibili 影视 顶部海报
 
 ---
+## 复联5的起点！洛基加冕故事之神
+![复联5的起点！洛基加冕故事之神](https://i0.hdslb.com/bfs/bangumi/image/074988e7d1293f7e3f253138c57c904372191c71.png)
+
+## 《单挑荒野：火之章》正在热播>>
+![《单挑荒野：火之章》正在热播>>](https://i0.hdslb.com/bfs/bangumi/image/62d47c4999a5d8e493509c806591c48e9cd130fd.png)
+
+
 ## 笑有新生：致敬春晚经典爆梗贾冰笑翻！
 ![笑有新生：致敬春晚经典爆梗贾冰笑翻！](https://i0.hdslb.com/bfs/bangumi/image/21f158b421b9469e285d7ed1449b152ebf76d0de.png)
 
