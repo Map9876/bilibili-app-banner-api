@@ -355,6 +355,10 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## 最弱辅助职能【话术士】
+![最弱辅助职能【话术士】](https://i0.hdslb.com/bfs/bangumi/image/8b82a1ba07fbec10e412716c86e15df903273485.png)
+
+
 ## 假面骑士加布
 ![假面骑士加布](https://i0.hdslb.com/bfs/bangumi/image/f2db307b5bd90b9c9b78927f5dc4a596e0855dad.png)
 
