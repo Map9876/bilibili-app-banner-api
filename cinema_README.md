@@ -1,6 +1,16 @@
 # Bilibili 影视 顶部海报
 
 ---
+## B站跨年晚会官宣！一起翻篇吧
+![B站跨年晚会官宣！一起翻篇吧](https://i0.hdslb.com/bfs/bangumi/image/b4592e1ac27daba0eceeda466f584a85cdb66d85.png)
+
+## 中华民族英雄 第二季 
+![中华民族英雄 第二季 ](https://i0.hdslb.com/bfs/bangumi/image/a467f1f87d6097c86e5f63616a2c89734343cdee.png)
+
+## 寻迹庞贝古城：与汤姆·希德勒斯顿同行
+![寻迹庞贝古城：与汤姆·希德勒斯顿同行](https://i0.hdslb.com/bfs/bangumi/image/95eb7fc40c771dbe5b395eae5aee8b41617a1849.png)
+
+
 ## 尼格买提王冰冰网球大战
 ![尼格买提王冰冰网球大战](https://i0.hdslb.com/bfs/bangumi/image/a30ddd71ccb5b5666bf555aebf2949778b21b44a.png)
 

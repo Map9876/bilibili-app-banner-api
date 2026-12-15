@@ -355,6 +355,13 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## 变形金刚：领袖之证 第一季
+![变形金刚：领袖之证 第一季](https://i0.hdslb.com/bfs/bangumi/image/76dd7110a0a3ba5c56adafdc61150c7c7d69b16f.png)
+
+## 默示录的四骑士 第二季
+![默示录的四骑士 第二季](https://i0.hdslb.com/bfs/bangumi/image/c171fa5a4120173248fdcb0f08d043bcd5b24794.png)
+
+
 ## 最弱辅助职能【话术士】
 ![最弱辅助职能【话术士】](https://i0.hdslb.com/bfs/bangumi/image/8b82a1ba07fbec10e412716c86e15df903273485.png)
 
