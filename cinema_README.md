@@ -1,6 +1,16 @@
 # Bilibili 影视 顶部海报
 
 ---
+## 2026灵笼盛典精编回顾上线！去观看
+![2026灵笼盛典精编回顾上线！去观看](https://i0.hdslb.com/bfs/bangumi/image/d3d0b8d850b21eaae073a6f8b89246f439aab447.png)
+
+## 看直播抽5090显卡！点击预约
+![看直播抽5090显卡！点击预约](https://i0.hdslb.com/bfs/bangumi/image/b4592e1ac27daba0eceeda466f584a85cdb66d85.png)
+
+## 三餐四季 第二季
+![三餐四季 第二季](https://i0.hdslb.com/bfs/bangumi/image/8fe6cb3b567b77617b22d855d59eae866a0e7595.png)
+
+
 ## B站跨年晚会官宣！一起翻篇吧
 ![B站跨年晚会官宣！一起翻篇吧](https://i0.hdslb.com/bfs/bangumi/image/b4592e1ac27daba0eceeda466f584a85cdb66d85.png)
 
