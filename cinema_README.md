@@ -1,6 +1,10 @@
 # Bilibili 影视 顶部海报
 
 ---
+## 克里斯·海姆斯沃斯：怀旧公路之旅
+![克里斯·海姆斯沃斯：怀旧公路之旅](https://i0.hdslb.com/bfs/bangumi/image/82392aa4d0613d0edcf50827f0842cd22a2ade89.png)
+
+
 ## 2026灵笼盛典精编回顾上线！去观看
 ![2026灵笼盛典精编回顾上线！去观看](https://i0.hdslb.com/bfs/bangumi/image/d3d0b8d850b21eaae073a6f8b89246f439aab447.png)
 

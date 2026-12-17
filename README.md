@@ -355,6 +355,16 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## Ｄｒ．ＳＴＯＮＥ 石纪元 (第三季)
+![Ｄｒ．ＳＴＯＮＥ 石纪元 (第三季)](https://i0.hdslb.com/bfs/bangumi/image/0a38913c3f66a735250bae13d57df3d1c5035a98.png)
+
+## 小马宝莉友谊魔法特别篇
+![小马宝莉友谊魔法特别篇](https://i0.hdslb.com/bfs/bangumi/image/b2d9d8e54c0422c033476ae94c7eae3cec6825e3.png)
+
+## 第一序列 第二季
+![第一序列 第二季](https://i0.hdslb.com/bfs/bangumi/image/d59a6cec84a52208674306a9855d77ec026012e5.png)
+
+
 
 ## 变形金刚：领袖之证 第一季
 ![变形金刚：领袖之证 第一季](https://i0.hdslb.com/bfs/bangumi/image/76dd7110a0a3ba5c56adafdc61150c7c7d69b16f.png)
