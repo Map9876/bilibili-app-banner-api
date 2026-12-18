@@ -355,6 +355,10 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## 家有怪可爱之大侦探 第一季
+![家有怪可爱之大侦探 第一季](https://i0.hdslb.com/bfs/bangumi/image/ff307ee79b175dfe2528da6e99b4067092109301.png)
+
+
 ## Ｄｒ．ＳＴＯＮＥ 石纪元 (第三季)
 ![Ｄｒ．ＳＴＯＮＥ 石纪元 (第三季)](https://i0.hdslb.com/bfs/bangumi/image/0a38913c3f66a735250bae13d57df3d1c5035a98.png)
 
