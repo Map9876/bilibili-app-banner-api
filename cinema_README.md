@@ -1,6 +1,22 @@
 # Bilibili 影视 顶部海报
 
 ---
+## 舅舅王耀庆来啦！打歌舞台欢乐开跳！
+![舅舅王耀庆来啦！打歌舞台欢乐开跳！](https://i0.hdslb.com/bfs/bangumi/image/3d5e4e5ef600b617e7e57f6810ad21e352f0acb2.png)
+
+## 人类视角下线，一起上天入地！
+![人类视角下线，一起上天入地！](https://i0.hdslb.com/bfs/bangumi/image/289ee0709443d5300cc3c478f0e407f630c97467.png)
+
+## 美声唱将实力开嗓，苏有朋也被歌声打动
+![美声唱将实力开嗓，苏有朋也被歌声打动](https://i0.hdslb.com/bfs/bangumi/image/16f9d46808add751c0ad538407dd34c95fea624b.png)
+
+## 五旬德爷勇闯撒哈拉
+![五旬德爷勇闯撒哈拉](https://i0.hdslb.com/bfs/bangumi/image/ada2a8938129076f890ee4c22fabb26a378b5d64.png)
+
+## 听五月天《笑忘歌》把2026翻篇
+![听五月天《笑忘歌》把2026翻篇](https://i0.hdslb.com/bfs/bangumi/image/4a400e96501f5c4c33cf2266b24eb0005a477761.png)
+
+
 ## 不限客流！明星创业小店能否抗住压力？
 ![不限客流！明星创业小店能否抗住压力？](https://i0.hdslb.com/bfs/bangumi/image/c8bd824f396fe1b2bcccb31b61cc140888063843.png)
 

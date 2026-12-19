@@ -355,6 +355,10 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## 魔偶马戏团
+![魔偶马戏团](https://i0.hdslb.com/bfs/bangumi/image/0d123e6b3c4da81e03ff50f33a44b54ba0e0e42d.png)
+
+
 ## 家有怪可爱之大侦探 第一季
 ![家有怪可爱之大侦探 第一季](https://i0.hdslb.com/bfs/bangumi/image/ff307ee79b175dfe2528da6e99b4067092109301.png)
 
