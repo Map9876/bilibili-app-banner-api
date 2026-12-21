@@ -1,6 +1,13 @@
 # Bilibili 影视 顶部海报
 
 ---
+## 苏勋伦高睿演绎走心舞台，一起沉浸吧
+![苏勋伦高睿演绎走心舞台，一起沉浸吧](https://i0.hdslb.com/bfs/bangumi/image/9f23b638d0fe83e9fb1dffaa8c7014f36816e258.png)
+
+## 陵水度假之旅继续，一起扬帆出海！
+![陵水度假之旅继续，一起扬帆出海！](https://i0.hdslb.com/bfs/bangumi/image/31d646475045b8a1b85e772fc84f42c31e70c089.png)
+
+
 ## 五旬德爷单挑撒哈拉
 ![五旬德爷单挑撒哈拉](https://i0.hdslb.com/bfs/bangumi/image/97422bae96e48d00f6513cac555da415b082d968.png)
 
