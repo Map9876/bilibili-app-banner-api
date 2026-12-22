@@ -355,6 +355,13 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## 变形金刚：领袖之证 第二季
+![变形金刚：领袖之证 第二季](https://i0.hdslb.com/bfs/bangumi/image/74580788891f92b6d989360e3c3af41d0e7f2636.png)
+
+## 青梅竹马绝对不会输的恋爱喜剧
+![青梅竹马绝对不会输的恋爱喜剧](https://i0.hdslb.com/bfs/bangumi/image/6262dcb9b17faf5835793deb8c3240d1b1c505ed.png)
+
+
 
 ## 食戟之灵 餐之皿
 ![食戟之灵 餐之皿](https://i0.hdslb.com/bfs/bangumi/image/6b1cbb5849083d82d91d1ce5488893a38005c3a4.png)

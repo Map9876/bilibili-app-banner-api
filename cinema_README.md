@@ -1,6 +1,13 @@
 # Bilibili 影视 顶部海报
 
 ---
+## 大秦谜案
+![大秦谜案](https://i0.hdslb.com/bfs/bangumi/image/aff666baf872bd91b6ced63785d1c92dd074a67b.png)
+
+## 铠甲勇士集结！热血DNA一键重燃！
+![铠甲勇士集结！热血DNA一键重燃！](https://i0.hdslb.com/bfs/bangumi/image/276853d58c21f29af78adf4ac1942c9344979d20.png)
+
+
 ## 苏勋伦高睿演绎走心舞台，一起沉浸吧
 ![苏勋伦高睿演绎走心舞台，一起沉浸吧](https://i0.hdslb.com/bfs/bangumi/image/9f23b638d0fe83e9fb1dffaa8c7014f36816e258.png)
 
