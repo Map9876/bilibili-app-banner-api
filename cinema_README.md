@@ -1,6 +1,16 @@
 # Bilibili 影视 顶部海报
 
 ---
+## 惊艳亮相！鞠婧祎陪你一起跨年！
+![惊艳亮相！鞠婧祎陪你一起跨年！](https://i0.hdslb.com/bfs/bangumi/image/ea832ea2916c56cbabb3aeda4a9449a2e13a3f4a.png)
+
+## 12月30日看汪东城曾沛慈燃炸银时空
+![12月30日看汪东城曾沛慈燃炸银时空](https://i0.hdslb.com/bfs/bangumi/image/b9ee28760ef802fcc854226c51079fb794016c4d.png)
+
+## 三餐四季 第二季 
+![三餐四季 第二季 ](https://i0.hdslb.com/bfs/bangumi/image/8fe6cb3b567b77617b22d855d59eae866a0e7595.png)
+
+
 ## 大秦谜案
 ![大秦谜案](https://i0.hdslb.com/bfs/bangumi/image/aff666baf872bd91b6ced63785d1c92dd074a67b.png)
 
