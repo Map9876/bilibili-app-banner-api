@@ -1,6 +1,13 @@
 # Bilibili 影视 顶部海报
 
 ---
+## 寻迹庞贝古城
+![寻迹庞贝古城](https://i0.hdslb.com/bfs/bangumi/image/95eb7fc40c771dbe5b395eae5aee8b41617a1849.png)
+
+## 来B站看跨年晚会丨好歌献给你
+![来B站看跨年晚会丨好歌献给你](https://i0.hdslb.com/bfs/bangumi/image/ea832ea2916c56cbabb3aeda4a9449a2e13a3f4a.png)
+
+
 ## 惊艳亮相！鞠婧祎陪你一起跨年！
 ![惊艳亮相！鞠婧祎陪你一起跨年！](https://i0.hdslb.com/bfs/bangumi/image/ea832ea2916c56cbabb3aeda4a9449a2e13a3f4a.png)
 

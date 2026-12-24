@@ -355,6 +355,13 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## 开口说英语
+![开口说英语](https://i0.hdslb.com/bfs/bangumi/image/de4b3e60f992d53b22d18c04152ea227011e8b21.png)
+
+## 白色相簿 上半篇章
+![白色相簿 上半篇章](https://i0.hdslb.com/bfs/bangumi/image/f180b88ca3d999167d99f5f5e24e3f0b437cf7b8.png)
+
+
 ## 青春猪头少年不会梦到怀梦美少女
 ![青春猪头少年不会梦到怀梦美少女](https://i0.hdslb.com/bfs/bangumi/image/07de3e0cbae4c1ac340c0474259d68e75eabf46a.png)
 
