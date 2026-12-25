@@ -355,6 +355,10 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## 昨日之歌
+![昨日之歌](https://i0.hdslb.com/bfs/bangumi/image/3bf2da9bb73482a1ac44e99016a29631d848b855.png)
+
+
 ## 开口说英语
 ![开口说英语](https://i0.hdslb.com/bfs/bangumi/image/de4b3e60f992d53b22d18c04152ea227011e8b21.png)
 
