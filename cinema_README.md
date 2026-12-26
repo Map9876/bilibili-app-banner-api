@@ -1,6 +1,25 @@
 # Bilibili 影视 顶部海报
 
 ---
+## 米卡与十个勤天李耕耘开启本周打歌时间
+![米卡与十个勤天李耕耘开启本周打歌时间](https://i0.hdslb.com/bfs/bangumi/image/3d5e4e5ef600b617e7e57f6810ad21e352f0acb2.png)
+
+## 养成系课堂大公开，民族声乐这场有看头
+![养成系课堂大公开，民族声乐这场有看头](https://i0.hdslb.com/bfs/bangumi/image/16f9d46808add751c0ad538407dd34c95fea624b.png)
+
+## 一份圣诞限定的心动
+![一份圣诞限定的心动](https://i0.hdslb.com/bfs/bangumi/image/d6ad187d0d9c346da16724cfa7794b86f2cb58b8.png)
+
+## 无论看多少次都热血沸腾！
+![无论看多少次都热血沸腾！](https://i0.hdslb.com/bfs/bangumi/image/e8476b132e50cd9cb51624b632ee1a972781711e.png)
+
+## 五旬德爷强势回归
+![五旬德爷强势回归](https://i0.hdslb.com/bfs/bangumi/image/ada2a8938129076f890ee4c22fabb26a378b5d64.png)
+
+## 晋升主治医师！肖恩迎接新挑战
+![晋升主治医师！肖恩迎接新挑战](https://i0.hdslb.com/bfs/bangumi/image/20dfd7ebfedf26cf49ac57f242634aaabfe4f785.png)
+
+
 ## 红树林种树，品地道湛江鲜味
 ![红树林种树，品地道湛江鲜味](https://i0.hdslb.com/bfs/bangumi/image/4ae0bb9ff736910ef878d14b3f4d7f4977a1bfd4.png)
 

@@ -355,6 +355,13 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## 萌鸡小队 第2季
+![萌鸡小队 第2季](https://i0.hdslb.com/bfs/bangumi/image/0e380e49072f3038462dd07932e0d5d9f160b981.png)
+
+## 不动声色的柏田与喜形于色的太田
+![不动声色的柏田与喜形于色的太田](https://i0.hdslb.com/bfs/bangumi/image/cf34f32d1e4645ef0196a83c5d674b8593999906.png)
+
+
 ## 昨日之歌
 ![昨日之歌](https://i0.hdslb.com/bfs/bangumi/image/3bf2da9bb73482a1ac44e99016a29631d848b855.png)
 
