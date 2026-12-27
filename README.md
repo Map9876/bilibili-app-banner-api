@@ -355,6 +355,10 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## 关于前辈很烦人的事
+![关于前辈很烦人的事](https://i0.hdslb.com/bfs/bangumi/image/66f8c0a29e91baa232fd3aeb1500ef88d7821eab.png)
+
+
 ## 萌鸡小队 第2季
 ![萌鸡小队 第2季](https://i0.hdslb.com/bfs/bangumi/image/0e380e49072f3038462dd07932e0d5d9f160b981.png)
 
