@@ -1,6 +1,19 @@
 # Bilibili 影视 顶部海报
 
 ---
+## 12月31日跨年之夜，把热爱唱给你听
+![12月31日跨年之夜，把热爱唱给你听](https://i0.hdslb.com/bfs/bangumi/image/ea832ea2916c56cbabb3aeda4a9449a2e13a3f4a.png)
+
+## 总台主持人与TVB演员切磋基本功
+![总台主持人与TVB演员切磋基本功](https://i0.hdslb.com/bfs/bangumi/image/31d646475045b8a1b85e772fc84f42c31e70c089.png)
+
+## 零元购时尚大牌又低价卖，图什么？
+![零元购时尚大牌又低价卖，图什么？](https://i0.hdslb.com/bfs/bangumi/image/35e4a3f6bbb319c41d175200e758541e5d97c910.png)
+
+## 尸兄出大电影了！今夕是何年？
+![尸兄出大电影了！今夕是何年？](https://i0.hdslb.com/bfs/bangumi/image/104dcb3c87e2f3e0032e3d5293ef9a9df0517a04.png)
+
+
 ## 贾冰于洋“猛男撒娇”笑翻全场！
 ![贾冰于洋“猛男撒娇”笑翻全场！](https://i0.hdslb.com/bfs/bangumi/image/0343fd9083844a8ba73eaec245eedd2de77b44f2.png)
 

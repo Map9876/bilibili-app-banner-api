@@ -355,6 +355,13 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## 小蜘蛛卢卡斯
+![小蜘蛛卢卡斯](https://i0.hdslb.com/bfs/bangumi/image/2837dd68ff84c8526b5c775881fd3700861c2fe7.png)
+
+## 国产动画冬季新番
+![国产动画冬季新番](https://i0.hdslb.com/bfs/bangumi/image/852f0383bb396a6e08f821c8e1e93399e05a8601.png)
+
+
 ## 关于前辈很烦人的事
 ![关于前辈很烦人的事](https://i0.hdslb.com/bfs/bangumi/image/66f8c0a29e91baa232fd3aeb1500ef88d7821eab.png)
 
