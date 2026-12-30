@@ -1,6 +1,19 @@
 # Bilibili 影视 顶部海报
 
 ---
+## 阴阳师杀疯了，狐妖当场破防
+![阴阳师杀疯了，狐妖当场破防](https://i0.hdslb.com/bfs/bangumi/image/f6c275ff8ab77655da9c7318a184a5e30a8d9961.png)
+
+## 古墓派 互动季 地下惊情 
+![古墓派 互动季 地下惊情 ](https://i0.hdslb.com/bfs/bangumi/image/43098bd2f7f76d775cbffb17d0aaadfdb80edc73.png)
+
+## 诺兰的男人，永不言败！
+![诺兰的男人，永不言败！](https://i0.hdslb.com/bfs/bangumi/image/497f8219699d6442aa1bb2aac021215c7af6849d.png)
+
+## 如此如此~这般这般~
+![如此如此~这般这般~](https://i0.hdslb.com/bfs/bangumi/image/5d425ae8d64702071c0a3064f3ceba9b0abbe99e.png)
+
+
 ## 西班牙喜剧，守灵夜爆出惊天秘密！
 ![西班牙喜剧，守灵夜爆出惊天秘密！](https://i0.hdslb.com/bfs/bangumi/image/6f277fddb754e2d130617fe784e06db1e3053f73.png)
 

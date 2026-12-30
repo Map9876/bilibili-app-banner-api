@@ -355,6 +355,13 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## 闽都侠仙传之靖姑
+![闽都侠仙传之靖姑](https://i0.hdslb.com/bfs/bangumi/image/77fdcfd9ec1f89256f768b8e3d6a5994c8807793.png)
+
+## 成神之日
+![成神之日](https://i0.hdslb.com/bfs/bangumi/image/57a10f3576fbe35cbb9b3bb6dac4511578f0c69c.png)
+
+
 ## 变形金刚：领袖之证 第三季
 ![变形金刚：领袖之证 第三季](https://i0.hdslb.com/bfs/bangumi/image/d1c3c85de97de6c5737d3a419ca0c7f3842477b9.png)
 
