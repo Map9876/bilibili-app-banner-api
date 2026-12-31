@@ -355,6 +355,10 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## 花牌情缘 第三季
+![花牌情缘 第三季](https://i0.hdslb.com/bfs/bangumi/image/108c8bbdbd20a26e725a866c27451f42a64ad34f.png)
+
+
 ## 闽都侠仙传之靖姑
 ![闽都侠仙传之靖姑](https://i0.hdslb.com/bfs/bangumi/image/77fdcfd9ec1f89256f768b8e3d6a5994c8807793.png)
 
