@@ -355,6 +355,13 @@ modules是一个列表，有多个
 每个id是一个榜，比如2015是头图banner，1986是玄幻榜，……是热门榜，图片链接在每个里面的 items中
 
 ---
+## 钱王传奇
+![钱王传奇](https://i0.hdslb.com/bfs/bangumi/image/77bea55c47a8e1f8be0e957603b6d89a32317856.png)
+
+## 一月动画种草激励计划
+![一月动画种草激励计划](https://i0.hdslb.com/bfs/bangumi/image/cecfe9d340f5842289d824504afe52016bfebe7b.png)
+
+
 ## 花牌情缘 第三季
 ![花牌情缘 第三季](https://i0.hdslb.com/bfs/bangumi/image/108c8bbdbd20a26e725a866c27451f42a64ad34f.png)
 

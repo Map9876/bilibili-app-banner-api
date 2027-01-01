@@ -1,6 +1,25 @@
 # Bilibili 影视 顶部海报
 
 ---
+## 长春冰雪之夜晚会全程回顾！
+![长春冰雪之夜晚会全程回顾！](https://i0.hdslb.com/bfs/bangumi/image/f6a8cdfcb10bdced627c068e1960c8138a4547b0.png)
+
+## 品牌招商会+英歌舞特训开启！
+![品牌招商会+英歌舞特训开启！](https://i0.hdslb.com/bfs/bangumi/image/c8bd824f396fe1b2bcccb31b61cc140888063843.png)
+
+## 国民级卡通联动，大头儿子变老总！
+![国民级卡通联动，大头儿子变老总！](https://i0.hdslb.com/bfs/bangumi/image/0c5b4816a84bb6aa62fe31b22cef2bb0febc300a.png)
+
+## 2.5亿！这就是欧美人的“西游记”吗
+![2.5亿！这就是欧美人的“西游记”吗](https://i0.hdslb.com/bfs/bangumi/image/20cb8401c5182824f69acafaac75643285aeaa29.png)
+
+## 我是你的宝
+![我是你的宝](https://i0.hdslb.com/bfs/bangumi/image/88ec51769851990c01132bf70b481619d05e22fe.png)
+
+## 开启2027！B站跨年晚会全程回顾
+![开启2027！B站跨年晚会全程回顾](https://i0.hdslb.com/bfs/bangumi/image/e7288ab29c2dc1987ccb42662ec6ed5e911adfcf.png)
+
+
 ## 你想获得来自奥德修斯的馈赠吗？
 ![你想获得来自奥德修斯的馈赠吗？](https://i0.hdslb.com/bfs/bangumi/image/7b624a89008f6ac7b725c64ec4e1b6b8f704eb35.png)
 
