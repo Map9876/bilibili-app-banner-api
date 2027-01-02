@@ -1,6 +1,19 @@
 # Bilibili 影视 顶部海报
 
 ---
+## 打歌X舞台新年歌会高燃来袭！
+![打歌X舞台新年歌会高燃来袭！](https://i0.hdslb.com/bfs/bangumi/image/3d5e4e5ef600b617e7e57f6810ad21e352f0acb2.png)
+
+## 东北殡葬F4，竭诚为您服务
+![东北殡葬F4，竭诚为您服务](https://i0.hdslb.com/bfs/bangumi/image/b47495a55357517fd9f4dbaf418f7a4af15b88ea.png)
+
+## 和齐豫周深一起见证唱将合作舞台！
+![和齐豫周深一起见证唱将合作舞台！](https://i0.hdslb.com/bfs/bangumi/image/16f9d46808add751c0ad538407dd34c95fea624b.png)
+
+## 惊喜联动！喜气洋洋过新年
+![惊喜联动！喜气洋洋过新年](https://i0.hdslb.com/bfs/bangumi/image/e7288ab29c2dc1987ccb42662ec6ed5e911adfcf.png)
+
+
 ## 长春冰雪之夜晚会全程回顾！
 ![长春冰雪之夜晚会全程回顾！](https://i0.hdslb.com/bfs/bangumi/image/f6a8cdfcb10bdced627c068e1960c8138a4547b0.png)
 
